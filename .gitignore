@@ -7,3 +7,4 @@ build/
 .vscode/
 */cmake-build-*/
 deep_ep.egg-info/
+*.so
